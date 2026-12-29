@@ -2,6 +2,7 @@
 title: "AI novinky: 29. prosince 2026"
 description: "Přehled sedmi nejdůležitějších zpráv o umělé inteligenci za posledních 24 hodin"
 pubDate: "Dec 29 2026"
+heroImage: "/ai-novinky.svg"
 ---
 
 Poslední den roku přinesl směs regulace, bezpečnostních incidentů a velkých investic. Níže je sedm zpráv, které stojí za pozornost.
